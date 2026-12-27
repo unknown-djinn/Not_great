@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-body: "Avenir Next", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-display: "Avenir Next", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+}
+html { background: #faf7f2; color-scheme: light; }
+body { font-family: var(--font-body); color: #1f2430; -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid #fc8019; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+@layer components {
+  .card { @apply rounded-card border border-slate2-200 bg-white shadow-[0_1px_2px_rgba(31,36,48,0.04)]; }
+  .btn { @apply inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-swiggy text-white hover:bg-swiggy-dark; }
+  .btn-ghost { @apply btn border border-slate2-200 bg-white text-slate2-900 hover:bg-slate2-50; }
+  .field { @apply w-full rounded-lg border border-slate2-200 bg-white px-3 py-2 text-sm text-slate2-900 placeholder:text-slate2-500; }
+  .label { @apply mb-1 block text-xs font-medium text-slate2-700; }
+}
